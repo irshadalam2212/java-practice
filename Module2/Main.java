@@ -112,7 +112,11 @@ class Patient {
         } else {
             this.age = 0;
         }
-        this.id = id;
+        if (id > 0) {
+            this.id = id;
+        } else {
+            this.id = 0;
+        }
     }
 
     double getAge() {
